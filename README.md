@@ -1,6 +1,6 @@
 # Kaviont Platform
 
-[![CI](https://github.com/mohamadjaafri/kaviont-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/mohamadjaafri/kaviont-platform/actions/workflows/ci.yml)
+[![CI](https://github.com/mohamadjaafri/kaviont-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/mohamadjaafri/kaviont-platform/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/mohamadjaafri/kaviont-platform)](https://github.com/mohamadjaafri/kaviont-platform/releases) [![License](https://img.shields.io/github/license/mohamadjaafri/kaviont-platform)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/mohamadjaafri/kaviont-platform)](https://github.com/mohamadjaafri/kaviont-platform/commits/main)
 
 **Cloud Infrastructure. Automation. Engineering.**
 
