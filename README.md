@@ -8,6 +8,28 @@ Kaviont is an independent engineering reference project for building a repeatabl
 
 > Status: early reference implementation. Kaviont is a working project name, not a cleared or registered product mark. This repository is an independent portfolio project and is not affiliated with any employer or customer.
 
+## At a glance
+
+```mermaid
+flowchart LR
+    Dev[Developer] --> CI[GitHub Actions CI]
+    CI --> TF[Terraform]
+    TF --> Azure[Azure: AKS, ACR, Key Vault]
+    CI --> Argo[Argo CD GitOps]
+    Argo --> Workload[AKS workload: FastAPI with Helm]
+    Workload --> Obs[Prometheus, Grafana, OpenTelemetry]
+    Local[Local: Docker Compose and kind] --> Workload
+```
+
+## Run it locally in 5 minutes
+
+No Azure subscription and no host Python installation required, only Docker Engine with Docker Compose v2:
+
+    make dev-up
+    make container-test
+
+Then open the API at http://127.0.0.1:8080 and the Kaviont Live market dashboard at http://127.0.0.1:8080/market. Stop everything with `make dev-down`. For the local Kubernetes and GitOps profile, see [docs/runbooks/local-development.md](docs/runbooks/local-development.md).
+
 ## Engineering scope
 
 - Modular Infrastructure as Code with Terraform.
